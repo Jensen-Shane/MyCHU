@@ -1,0 +1,41 @@
+MyCHU HarmonyOS Native Edition
+==============================
+
+This repository is a HarmonyOS native rewrite (ArkTS / ArkUI) based on the
+original MyCHU project:
+
+  Original project: MyCHU
+  Original author:  RinnMoe
+  Original source:  https://github.com/RinnMoe/my_chu
+  Original license: Mozilla Public License 2.0 (MPL-2.0)
+
+The original project's README also acknowledges inspiration from:
+  - HFUT-Schedule: https://github.com/Chiu-xaH/HFUT-Schedule
+  - DanXi:         https://github.com/DanXi-Dev/DanXi
+
+Modifications in this repository
+--------------------------------
+
+This is a modified version of the original work, not an official release of
+the original project. The main modifications are:
+
+  - Rewritten the application in HarmonyOS ArkTS / ArkUI using the Stage model.
+  - Scoped features to the Weishui campus and a single-account personal use case.
+  - Added native login keep-alive using Asset Store Kit and silent CAS re-login.
+  - Added native widgets, immersive HdsTabs navigation, personalization options,
+    light / dark appearance modes, and Petal Maps / indoor map integration.
+  - Removed several features that are not needed for the personal build.
+
+Files including the application name, app icon and related visual assets are
+reused or adapted from the original project and remain subject to MPL-2.0.
+The application is not affiliated with or endorsed by Chang'an University or
+the original author.
+
+License
+-------
+
+This Source Code Form is subject to the terms of the Mozilla Public License,
+v. 2.0. If a copy of the MPL was not distributed with this file, You can obtain
+one at https://mozilla.org/MPL/2.0/.
+
+A full copy of the license is included in the LICENSE file in this repository.

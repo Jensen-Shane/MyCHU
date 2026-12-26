@@ -1,0 +1,48 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "MyCHU 长安大学校园助手（鸿蒙原生版）"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "MyCHU 长安大学校园助手（非官方鸿蒙原生重制版）"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "MyCHU"
+    },
+    {
+      "name": "permission_reason_calendar",
+      "value": "用于把课表写入系统日历，按设置的提前时间提醒你上课"
+    },
+    {
+      "name": "permission_reason_location",
+      "value": "用于在渭水校区地图上显示你的当前位置"
+    },
+    {
+      "name": "EntryFormAbility_label",
+      "value": "MyCHU 桌面课表"
+    },
+    {
+      "name": "EntryFormAbility_desc",
+      "value": "在桌面查看今日课表与本周课表"
+    },
+    {
+      "name": "widget_today_name",
+      "value": "今日课表"
+    },
+    {
+      "name": "widget_today_desc",
+      "value": "一眼看清今天要上的课、时间和教室"
+    },
+    {
+      "name": "widget_week_name",
+      "value": "本周课表"
+    },
+    {
+      "name": "widget_week_desc",
+      "value": "一周七天课程总览，当前星期与当天课程高亮显示"
+    }
+  ]
+}
