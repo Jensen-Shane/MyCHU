@@ -520,7 +520,6 @@ struct ClassroomPage {
       this.items = appended;
       this.pageIndex = outcome.page.pageIndex;
       this.hasMore = outcome.page.hasMore();
-      this.dataRevision++;
     } else if (outcome.message.length > 0) {
       this.loadMoreError = outcome.message;
       this.loadMoreAuthError = outcome.authError;
